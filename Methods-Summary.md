@@ -56,7 +56,7 @@ This section lists and describes all the public methods in the library with thei
    * **Description**:  get heating device pin
    * **Parameters**: none
    * **Return value**: the Arduino pin number the thermostat heating device should be attached to
-*  `void SimpleThermostat::handle()``
+*  ``void SimpleThermostat::handle()``
    * **Description**: Read current temperature from the attached sensor and handle cooling and heating devices as it follow.
      * If the current temperature is higher than the desired temperature+the upper threesold, turn on the cooling device only.
      * If the current temperature is lower than the desired temperature-the lower threesold, turn on the heating device only.
