@@ -1,4 +1,4 @@
-# Methods Summary#
+# Methods Summary
 This section lists and describes all the public methods in the library with their prototype, required parameters and return value.
 
 *  ``SimpleThermostat::SimpleThermostat(unsigned short coolingPin, unsigned short heatingPin, unsigned short sensorPin,int type)``
